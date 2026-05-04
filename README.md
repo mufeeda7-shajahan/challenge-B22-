@@ -1,2 +1,7 @@
-# challenge-B22-
-GitHub Respository created as part of FY-S2 Activity challenge -B22
+# Activity Challenge B22
+
+This repository is created as part of the FY-S2 Activity Challenge.
+
+Name: Mufeeda Shajahan  
+Department: CSE  
+College: UKF College of Engineering & Technology
